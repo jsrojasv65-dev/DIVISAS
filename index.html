@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor de Divisas - Sebastian Rojas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💱 Conversor de Divisas</h1>
+    <p>Creado por <strong>Sebastian Rojas</strong></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Convierte fácilmente entre monedas</h2>
+
+      <div class="form-group">
+        <label for="amount">Monto:</label>
+        <input type="number" id="amount" placeholder="Ingrese el monto" min="0" />
+      </div>
+
+      <div class="form-group">
+        <label for="fromCurrency">De:</label>
+        <select id="fromCurrency"></select>
+      </div>
+
+      <div class="form-group">
+        <label for="toCurrency">A:</label>
+        <select id="toCurrency"></select>
+      </div>
+
+      <button id="convertBtn">Convertir</button>
+
+      <div id="result"></div>
+      <p id="datetime"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>📧 Contacto: sebastian.rojas@email.com</p>
+    <p>© 2025 Conversor de Divisas - Sebastian Rojas</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
